@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title> IronForge-Membership </title>
+<link rel="stylesheet" href="css\bootstrap.min.css">
+<link rel="stylesheet" href="css\style.css">
+</head>
+<body>
+<header class="sticky-top">
+<nav class="navbar navbar-expand-lg navbar-dark top">
+<div class="container">
+<a class="navbar-brand" href="Index.html"><img src="images\logo.png" alt="IronForge" height="50"> IronForge<small>Fitness & Wellness Centre</small></a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse justify-content-end" id="menu"><ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link" href="Index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="Programs.html">Programs</a></li>
+<li class="nav-item"><a class="nav-link active" href="Membership.html">Membership</a></li>
+<li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+<li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+</ul></div>
+</div>
+</nav>
+</header>
+<main>
+<div class="container py-4"><h2 class="title">Membership Plans</h2><div class="row g-4"><div class="col-12 col-md-6"><div class="card box h-100"><h3 class="top text-white text-center p-3">Basic Plan</h3><div class="card-body d-flex flex-column"><h4>Rs.2,000/month</h4><ul class="list-unstyled"><li> Gym Access</li><li>✔ Basic Facilities</li><li>✔ Fitness Support</li></ul><a class="btn btn-orange mt-auto" href="Contact.html">Join Now</a></div></div></div><div class="col-12 col-md-6"><div class="card box h-100"><h3 class="top text-white text-center p-3">Premium Plan</h3><div class="card-body d-flex flex-column"><h4>Rs.4,000/month</h4><ul class="list-unstyled"><li>✔ Gym Access</li><li>✔ All Programs</li><li>✔ Personal Training</li><li>✔ Health Monitoring</li></ul><a class="btn btn-orange mt-auto" href="contact.html">Join Now</a></div></div></div></div>
+<h2 class="title">BMI Calculator</h2>
+<form id="bmiForm" class="box p-3 row g-3 align-items-end">
+<div class="col-md-4"><label for="weight">Weight (kg)</label><input type="number" step="any" min="1" id="weight" class="form-control" required></div>
+<div class="col-md-4"><label for="height">Height (m)</label><input type="number" step="0.01" min="0.5" max="2.5" id="height" class="form-control" required></div>
+<div class="col-md-4"><button class="btn btn-orange w-100">Calculate BMI</button></div>
+<div class="col-12"><div class="alert alert-success text-center mb-0" id="result">Your BMI:</div></div>
+</form></div>
+</main>
+<footer class="top text-white py-3"><div class="container d-flex flex-wrap justify-content-between">
+<span> 2025 Ironforge Fitness  & Wellness Centre. All rights reserved</span>
+<span><img src="images\facebook.png" height="32" alt="facebook"> <img src="images\youtube.png" height="32" alt="youtube"> <img src="images\instagram.png" height="32" alt="instagram"></span>
+</div></footer>
+<script src="js\bootstrap.bundle.min.js"></script>
+<script src="js\script.js"></script>
+</body>
+</html>
